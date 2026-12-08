@@ -54,6 +54,7 @@
 | [0205-isomorphic-strings](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0205-isomorphic-strings/) | Easy |
 | [0402-remove-k-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1544-make-the-string-great/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -92,6 +93,7 @@
 | [0402-remove-k-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1544-make-the-string-great/) | Easy |
 | [3174-clear-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/3174-clear-digits/) | Easy |
@@ -164,4 +166,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 <!---LeetCode Topics End-->
