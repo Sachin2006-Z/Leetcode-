@@ -57,6 +57,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1544-make-the-string-great/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3174-clear-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/3174-clear-digits/) | Easy |
 ## Recursion
@@ -96,6 +97,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1544-make-the-string-great/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [3174-clear-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/3174-clear-digits/) | Easy |
 | [3834-merge-adjacent-equal-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Simulation
@@ -143,6 +145,7 @@
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
+| [2000-reverse-prefix-of-word](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
