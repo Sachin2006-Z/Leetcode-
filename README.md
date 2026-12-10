@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0357-count-numbers-with-unique-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
+| [0441-arranging-coins](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0441-arranging-coins/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0483-smallest-good-base](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0483-smallest-good-base/) | Hard |
@@ -117,6 +118,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0275-h-index-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0275-h-index-ii/) | Medium |
+| [0441-arranging-coins](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0441-arranging-coins/) | Easy |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
 | [0483-smallest-good-base](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0483-smallest-good-base/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
