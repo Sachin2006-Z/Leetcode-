@@ -52,6 +52,7 @@
 | [0141-linked-list-cycle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0205-isomorphic-strings](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0205-isomorphic-strings/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0981-time-based-key-value-store/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -59,6 +60,7 @@
 | [0205-isomorphic-strings](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0205-isomorphic-strings/) | Easy |
 | [0402-remove-k-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
+| [0981-time-based-key-value-store](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1544-make-the-string-great](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1544-make-the-string-great/) | Easy |
@@ -125,6 +127,7 @@
 | [0441-arranging-coins](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0441-arranging-coins/) | Easy |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
 | [0483-smallest-good-base](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0483-smallest-good-base/) | Hard |
+| [0981-time-based-key-value-store](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Counting Sort
@@ -184,6 +187,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Randomized
 | Problem Name | Difficulty |
 | ------- | ------- |
