@@ -35,6 +35,7 @@
 | [0274-h-index](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0274-h-index/) | Medium |
 | [0275-h-index-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0275-h-index-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -58,6 +59,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0205-isomorphic-strings](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0205-isomorphic-strings/) | Easy |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
 | [0402-remove-k-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0402-remove-k-digits/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0981-time-based-key-value-store/) | Medium |
@@ -192,4 +194,32 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Bellman–Ford Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Floyd–Warshall Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
 <!---LeetCode Topics End-->
