@@ -40,6 +40,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
+| [0735-asteroid-collision](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0739-daily-temperatures/) | Medium |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
@@ -101,6 +102,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0402-remove-k-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0402-remove-k-digits/) | Medium |
+| [0735-asteroid-collision](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -112,6 +114,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0735-asteroid-collision](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3174-clear-digits](https://github.com/Sachin2006-Z/Leetcode-/tree/main/3174-clear-digits/) | Easy |
