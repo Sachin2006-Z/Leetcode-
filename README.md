@@ -131,6 +131,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0275-h-index-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0275-h-index-ii/) | Medium |
+| [0278-first-bad-version](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0278-first-bad-version/) | Easy |
 | [0436-find-right-interval](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0436-find-right-interval/) | Medium |
 | [0441-arranging-coins](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0441-arranging-coins/) | Easy |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
@@ -228,4 +229,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0399-evaluate-division/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
