@@ -81,6 +81,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
 | [0274-h-index](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0274-h-index/) | Medium |
 | [0436-find-right-interval](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0436-find-right-interval/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
@@ -98,6 +99,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
+| [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0206-reverse-linked-list/) | Easy |
 ## Stack
@@ -161,6 +163,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
+| [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
@@ -233,4 +236,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0278-first-bad-version/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
 <!---LeetCode Topics End-->
