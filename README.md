@@ -44,6 +44,7 @@
 | [0735-asteroid-collision](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0739-daily-temperatures/) | Medium |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
+| [0986-interval-list-intersections](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0986-interval-list-intersections/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1390-four-divisors](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1390-four-divisors/) | Medium |
@@ -167,6 +168,7 @@
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
+| [0986-interval-list-intersections](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0986-interval-list-intersections/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -244,4 +246,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0986-interval-list-intersections](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0986-interval-list-intersections/) | Medium |
 <!---LeetCode Topics End-->
