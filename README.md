@@ -41,6 +41,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0735-asteroid-collision](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0739-daily-temperatures/) | Medium |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
@@ -88,6 +89,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/Sachin2006-Z/Leetcode-/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 ## Enumeration
@@ -139,6 +141,7 @@
 | [0441-arranging-coins](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0441-arranging-coins/) | Easy |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
 | [0483-smallest-good-base](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0483-smallest-good-base/) | Hard |
+| [0658-find-k-closest-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Sachin2006-Z/Leetcode-/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
@@ -166,6 +169,7 @@
 | [0141-linked-list-cycle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0141-linked-list-cycle/) | Easy |
 | [0148-sort-list](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0148-sort-list/) | Medium |
 | [0475-heaters](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0475-heaters/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0844-backspace-string-compare/) | Easy |
 | [0870-advantage-shuffle](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0870-advantage-shuffle/) | Medium |
 | [0986-interval-list-intersections](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0986-interval-list-intersections/) | Medium |
@@ -193,6 +197,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0658-find-k-closest-elements/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -250,4 +255,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0986-interval-list-intersections](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0986-interval-list-intersections/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/Sachin2006-Z/Leetcode-/tree/main/0658-find-k-closest-elements/) | Medium |
 <!---LeetCode Topics End-->
